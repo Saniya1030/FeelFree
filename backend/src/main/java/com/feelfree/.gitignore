@@ -1,0 +1,19 @@
+# Frontend
+frontend-react/node_modules/
+frontend-react/dist/
+
+# Backend
+backend/target/
+
+# Environment
+.env
+
+# IntelliJ
+.idea/
+*.iml
+
+# Secrets
+application.properties
+
+
+target/
